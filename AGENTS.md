@@ -7,7 +7,7 @@
 - Frontend source baseline:
   `https://github.com/StorywithLove/storywithlove.github.io`, branch `main`.
 - Backend source baseline:
-  `https://github.com/StorywithLove/pv-data-api`, branch `main`.
+  `https://github.com/StorywithLove/pv-platform`, branch `main`.
   The backend repository is private.
 - Frontend deployment: GitHub Pages through the repository's Pages workflow.
 - Backend deployment: OCI under `/data/pv-forecast`.
